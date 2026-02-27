@@ -6,7 +6,7 @@
 
 # Good First Issue Finder by EddieHub
 
-Good First Issue Finder helps new open source contributors to make it easy to get into the world of open source through good first issues.
+Good First Issue Finder helps new open source contributors get started in the world of open source by finding beginner-friendly issues.
 
 ![eddiehub issue finder](https://github.com/user-attachments/assets/093b84ac-0fb8-43ab-aa55-0992a01d8fc5)
 
