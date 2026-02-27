@@ -79,7 +79,7 @@ npx playwright install --with-deps
 
 ## 🛡️ License
 
-Good first issue finder is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Good First Issue Finder is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 💪 Thanks to all Contributors
 
